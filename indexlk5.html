@@ -18,6 +18,7 @@
                     <li><a href="#tentang">Tentang</a></li>
                     <li><a href="#Skill">Skill</a></li>
                     <li><a href="#proyek">Proyek</a></li>
+                    <li><a href="#sosial-media">Sosial Media</a></li>
                     <li><a href="#kontak">Kontak</a></li>
                     </ul>
                 </nav>
@@ -84,6 +85,22 @@
             </ul>
             </article>
         </section>
+    <!-- sosial media -->
+        <section id="sosial-media">
+            <h2>Sosial Media</h2>
+            <div class="social-container" style="display: flex; gap: 15px; margin-top: 15px; flex-wrap: wrap;">
+                <article style="background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); flex: 1; min-width: 200px;">
+                    <p style="margin: 0;"><strong>Instagram:</strong> <a href="#" style="color: #ff66b2; text-decoration: none;">@deviadbt</a></p>
+                </article>
+                <article style="background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); flex: 1; min-width: 200px;">
+                    <p style="margin: 0;"><strong>LinkedIn:</strong> <a href="#" style="color: #ff66b2; text-decoration: none;">Devia Amanda</a></p>
+                </article>
+                <article style="background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); flex: 1; min-width: 200px;">
+                    <p style="margin: 0;"><strong>GitHub:</strong> <a href="https://github.com/deviadbt888-cpu" target="_blank" style="color: #ff66b2; text-decoration: none;">deviadbt888-cpu</a></p>
+                </article>
+            </div>
+        </section>
+
     <!-- kontak -->
 
     
@@ -119,6 +136,16 @@
                 </select>
             </div>
             <div class="form-group" style="margin-bottom: 20px;">
+                <label for="socialMedia" style="display: block; margin-bottom: 8px; font-weight: bold; font-size: 1.1rem; color: #444;">Social Media:</label>
+                <select id="socialMedia" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit;" required>
+                    <option value="">-- Pilih Social Media --</option>
+                    <option value="Instagram">Instagram</option>
+                    <option value="LinkedIn">LinkedIn</option>
+                    <option value="Twitter">Twitter</option>
+                    <option value="GitHub">GitHub</option>
+                </select>
+            </div>
+            <div class="form-group" style="margin-bottom: 20px;">
                 <label for="pesan" style="display: block; margin-bottom: 8px; font-weight: bold; font-size: 1.1rem; color: #444;">Pesan:</label>
                 <textarea id="pesan" rows="4" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit;" placeholder="Tulis Pesan Anda..." required></textarea>
             </div>
@@ -133,6 +160,7 @@
             <p style="margin-bottom: 8px;"><strong>Email:</strong> <span id="resEmail"></span></p>
             <p style="margin-bottom: 8px;"><strong>No HP:</strong> <span id="resHP"></span></p>
             <p style="margin-bottom: 8px;"><strong>Kategori:</strong> <span id="resKategori"></span></p>
+            <p style="margin-bottom: 8px;"><strong>Social Media:</strong> <span id="resSocialMedia"></span></p>
             <p style="margin-bottom: 8px;"><strong>Pesan:</strong> <span id="resPesan"></span></p>
         </article>
     </div>
@@ -155,6 +183,7 @@
         const email = document.getElementById('email').value;
         const hp = document.getElementById('hp').value;
         const kategori = document.getElementById('kategori').value;
+        const socialMedia = document.getElementById('socialMedia').value;
         const pesan = document.getElementById('pesan').value;
 
         // 3. Menampilkan Alert
@@ -165,6 +194,7 @@
         document.getElementById('resEmail').innerText = email;
         document.getElementById('resHP').innerText = hp;
         document.getElementById('resKategori').innerText = kategori;
+        document.getElementById('resSocialMedia').innerText = socialMedia;
         document.getElementById('resPesan').innerText = pesan;
 
         // 5. Memunculkan kontainer tampilan hasil
